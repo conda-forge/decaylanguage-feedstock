@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: decaylanguage
-  version: "1.1.4"
+  version: "1.2.0"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/decaylanguage-${{ version }}.tar.gz
-  sha256: 17f16206328720ece7cf754e209b6a0a9c069c54c1f692ae35280de54a116792
+  sha256: a69d20a824d79dc69ca8e9102bbda54e7d39994403be797d6df472bb7a5882e3
 
 build:
   number: 0
